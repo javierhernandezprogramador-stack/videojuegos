@@ -1,0 +1,26 @@
+{
+  "name": "videojuegos",
+  "version": "1.0.0",
+  "description": "clásicos de video juegos",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch src/scss:build/css",
+    "dev": "gulp"
+  },
+  "keywords": [
+    "SASS",
+    "NPM",
+    "GULP"
+  ],
+  "author": "Javier Hernández Sánchez",
+  "license": "ISC",
+  "dependencies": {
+    "sass": "^1.77.0"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-terser": "^2.1.0"
+  }
+}

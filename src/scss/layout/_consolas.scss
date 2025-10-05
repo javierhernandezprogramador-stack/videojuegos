@@ -1,0 +1,70 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+.consolas {
+    background-color: v.$azulMarino;
+    padding-bottom: 2rem;
+
+    h3 {
+        color: v.$amarillo;
+        text-align: center;
+        padding-top: 2rem
+    }
+
+    .consolas__contenido {
+        @include m.contenedor;
+
+        @include m.tablet {
+            @include m.grid(4, 5rem);
+        }
+    }
+}
+
+.imagen_contenido {
+    img {
+        height: 100%;
+    }
+
+    &:hover {
+        cursor: pointer;
+    }
+}
+
+
+.modal {
+    position: fixed; //elemento fijo
+    inset: 0;
+    background-color: rgba(v.$negro, .5);
+    display: grid;
+    place-items: center;
+
+    img {
+        width: 80rem;
+    }
+
+    animation: fadeIn ease-in .5s;
+
+    &.animacion {
+        animation: fadeOut ease-in .5s;
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeOut {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;    
+    }
+}

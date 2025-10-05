@@ -1,0 +1,60 @@
+@use 'base/variables' as v;
+@use 'base/mixins' as m;
+
+
+.clasicos {
+    background-color: v.$fondo;
+
+    h3 {
+        text-align: center;
+        color: v.$amarillo;
+        padding-top: 2rem
+    }
+}
+
+.clasicos__contenido {
+
+    @include m.contenedor;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 4rem;
+
+    .contenido__descripcion {
+        order: 1;
+    }
+
+    .contenido__imagen {
+        order: 2;
+    }
+
+    img {
+        max-width: 60rem;
+        max-height: 40rem;
+        overflow: hidden;
+    }
+
+    p {
+        color: v.$blanco;
+    }
+
+    h2 {
+        color: v.$rosa;
+        text-align: center;
+        margin: 0;
+    }
+
+    @include m.tablet {
+
+        .contenido__descripcion { //volvemos a restrablecer los valores
+            order: 2;
+        }
+
+        .contenido__imagen {
+            order: 1;
+        }
+
+        @include m.grid(2, 5rem);
+    }
+}
